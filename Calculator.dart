@@ -1,8 +1,10 @@
 // Calculator.dart
 // Gapayao Ruth
 // A simple calculator program in Dart
-// This program performs basic arithmetic operations: +, -, *, /
+// This program performs basic arithmetic operations: addition, subtraction, multiplication, and division.
 
+/// The Calculator class provides methods to perform
+/// basic arithmetic operations: add, subtract, multiply, and divide.
 class Calculator {
   double add(double a, double b) => a + b;
   double subtract(double a, double b) => a - b;
